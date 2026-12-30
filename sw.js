@@ -1,4 +1,4 @@
-const CACHE_NAME = 'expenses-pwa-v1';
+const CACHE_NAME = 'expenses-pwa-v10'; // was v1
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (event) => {
